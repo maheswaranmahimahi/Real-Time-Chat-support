@@ -248,11 +248,11 @@ Through this project, I learned:
 
 ## 15. Author
 
-**Developed by:** Maheswaran
+**Developed by:** Maheswaran S
 
-**Internship:** Prodigy Infotech – Full Stack Web Development
+**Internship:** codtech intern – Full Stack Web Development
 
-**Task:** Task 04 – Real-Time Chat Application
+**Task:** Real-Time Chat Application
 
 ## 16. License
 
