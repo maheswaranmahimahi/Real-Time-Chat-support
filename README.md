@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-ChatWave is a full-stack real-time chat application developed as part of the Prodigy Infotech Full Stack Web Development Internship (Task 04).
+ChatWave is a full-stack real-time chat application developed as part of the codtech intern Full Stack Web Development Internship .
 
 The application allows users to create accounts, log in securely, join different chat rooms, and exchange messages instantly with other connected users.
 
